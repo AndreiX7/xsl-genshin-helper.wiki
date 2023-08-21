@@ -26,7 +26,7 @@ Here are the list of rewards that can be obtained:
 
 | Reward  | Chance (%) |
 | ------------- | ------------- | 
-| Free-claim (Waived claim cost) | 5.00 |
+| Free-claim (Waived claim cost) | 3.33 |
 | 1-week worth of complimentary claim credits | 2.00 |
 | 1-month worth of complimentary claim credits | 0.69 |
 | 3-months worth of complimentary claim credits | 0.20 |
