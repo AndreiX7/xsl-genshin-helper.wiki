@@ -36,8 +36,8 @@ Here are the list of rewards that can be obtained:
 **Note**: One reward can only be obtained per claim. If you are too lucky to get two or more rewards on one claim, only the reward with the least value will be given.
 
 ## Trinkets
-**Trinkets** are a way to keep a balance to pay for CurioLab services and products.
-Trinkets works on a prepaid basis for services provided by CurioLab. This means you have to top-up your account regularly to avoid running out of balance. You will receive a discord notification when your credit balance falls under 20% of the balance after your last top-up.
+**Trinkets** are a way to keep a balance to pay for CurioTech services and products.
+Trinkets works on a prepaid basis for services provided by CurioTech. This means you have to top-up your account regularly to avoid running out of balance. You will receive a discord notification when your credit balance falls under 20% of the balance after your last top-up.
 
 ## Trinket Value
 One Trinket is equivalent to 1.00 Philippine Peso / 0.019 US Dollars
