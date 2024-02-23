@@ -1,7 +1,14 @@
+## ⚠️ Notice
+Starting **March 1, 2024**, free services will no longer be available.
+
+***
+
 ## API changes
 HoYoLAB made API changes on claiming daily rewards. Captcha is being triggered after the first day of claiming daily rewards for the month. Due to these changes, we will now charge a small amount per captcha solved during the automation process, and this results to the automation of claiming daily rewards to be a paid service.
 
-Other services such as auto-redeeming of codes / real-time notes will remain **free-of-charge** as long as there are no captchas involved in the process.
+~~Other services such as auto-redeeming of codes / real-time notes will remain **free-of-charge** as long as there are no captchas involved in the process.~~
+
+
 
 ## Pricing
 
